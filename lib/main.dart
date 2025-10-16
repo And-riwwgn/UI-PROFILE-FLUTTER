@@ -144,8 +144,8 @@ class ProfilePage extends StatelessWidget {
                         const SizedBox(height: 25),
 
                         // Informasi umum
-                        infoTile(Icons.badge, "NIM", "2317120001"),
-                        infoTile(Icons.group, "KOM", "A1"),
+                        infoTile(Icons.badge, "NIM", "241712062"),
+                        infoTile(Icons.group, "KOM", "B1"),
                         infoTile(
                           Icons.email,
                           "Email",
